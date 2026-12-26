@@ -13,7 +13,7 @@ export const games = {
     privacy: [
       [
         'What stays on your device',
-        'Your nickname, settings, progress and best scores, the questions and cards you’ve seen recently, and unfinished games that can be picked up again. Those include the names of everyone playing. For the party games, your choices and best scores are saved, but never drawings, unfinished rounds or names typed for the bluffing game.',
+        'Your nickname, settings, progress and best scores, the questions and cards you’ve seen recently, the questions you missed, how hard your questions should be, and unfinished games that can be picked up again. Those include the names of everyone playing. For the party games, your choices and best scores are saved, but never drawings, unfinished rounds or names typed for the bluffing game.',
       ],
       [
         'Motion',
