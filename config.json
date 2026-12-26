@@ -1,0 +1,11 @@
+{
+  "contactEmail": "support@example.com",
+  "developer": "",
+  "baseUrl": "https://kerollosl.github.io/game-help",
+  "host": "GitHub",
+  "updated": "2026-12-26",
+  "games": {
+    "arcade": { "name": "Coptic Trivia", "publish": true },
+    "village": { "name": "Mafia", "publish": false }
+  }
+}

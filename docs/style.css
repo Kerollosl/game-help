@@ -1,0 +1,57 @@
+/* Fonts are the games' own, served from here so no font service sees visitors. */
+@font-face { font-family: "DM Sans"; font-weight: 400; font-display: swap; src: url("assets/dm-sans-400.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-weight: 700; font-display: swap; src: url("assets/dm-sans-700.woff2") format("woff2"); }
+@font-face { font-family: Alexandria; font-weight: 100 900; font-display: swap; src: url("assets/alexandria-variable-latin.woff2") format("woff2"); }
+@font-face { font-family: Bricolage; font-weight: 800; font-display: swap; src: url("assets/bricolage-800.woff2") format("woff2"); }
+
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fff, #17151c);
+  --ink: light-dark(#231f29, #f1eef5);
+  --soft: light-dark(#5d5666, #b8b0c2);
+  --line: light-dark(#e2dde8, #3a3543);
+  --band: #3d1f4a;
+  --accent: #ecc965;
+  --link: light-dark(#643878, #ddb9ee);
+  --display: Alexandria, system-ui, sans-serif;
+}
+.village { --band: #1b1530; --accent: #d6f25c; --link: light-dark(#5b4488, #cbb8f5); --display: Bricolage, system-ui, sans-serif; }
+
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 "DM Sans", system-ui, sans-serif; overflow-wrap: break-word; }
+.wrap { max-width: 760px; margin: auto; padding-inline: 20px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 1.15; }
+h1 { font-size: clamp(32px, 7vw, 46px); }
+h2 { font-size: 23px; margin-bottom: 8px; }
+h3 { font-size: 19px; margin-bottom: 6px; }
+p + p { margin-top: 10px; }
+a { color: var(--link); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+main a:focus-visible { outline-color: var(--link); }
+
+header { background: var(--band); color: #fff; }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; padding-block: 36px 0; }
+header img { border-radius: 22px; box-shadow: 0 0 0 2px rgb(255 255 255 / .22); }
+header .wrap > div { flex: 1; }
+.name { color: var(--accent); font-weight: 700; margin-bottom: 4px; }
+nav { flex-basis: 100%; display: flex; gap: 28px; margin-top: 8px; }
+nav a { color: #fff; font-weight: 700; text-decoration: none; padding: 12px 0 10px; border-bottom: 4px solid transparent; }
+nav a[aria-current] { border-color: var(--accent); }
+.home header .wrap { padding-block: 36px; }
+
+main { padding-block: 36px 56px; }
+.lead { font-size: 21px; line-height: 1.45; }
+.date { color: var(--soft); font-size: 15px; margin-top: 12px; }
+section { padding-top: 28px; }
+.contact { padding-bottom: 32px; margin-bottom: 32px; border-bottom: 1px solid var(--line); }
+.contact .mail { font-size: 21px; }
+.mail { font-weight: 700; overflow-wrap: anywhere; }
+.todo { background: #ffe08a; color: #3b2a00; padding: 2px 8px; border-radius: 6px; }
+h2 + section { padding-top: 12px; }
+.game { display: flex; gap: 18px; padding-block: 24px; border-bottom: 1px solid var(--line); }
+.game:first-child { padding-top: 0; }
+.game img { border-radius: 16px; flex: none; }
+.links { display: flex; gap: 24px; font-weight: 700; }
+.links a { padding-block: 8px; }
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; padding-block: 24px 40px; }
