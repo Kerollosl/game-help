@@ -13,25 +13,25 @@ export const games = {
     privacy: [
       [
         'What stays on your device',
-        'Your nickname, settings, progress, streaks and best scores, the questions and cards you’ve seen recently, today’s Daily Word tries, and any unfinished game. An unfinished trivia game includes the names of everyone playing. Names typed for Imposter and drawings from Sketch It are never saved.',
+        'Your nickname, settings, progress and best scores, the questions and cards you’ve seen recently, and unfinished games that can be picked up again. Those include the names of everyone playing. For the party games, your choices and best scores are saved, but never drawings, unfinished rounds or names typed for the bluffing game.',
       ],
       [
         'Motion',
-        'If you allow it, Forehead Guess reads how your phone is tilted during a round so you can tip it for Correct or Pass. The readings are used at that moment and never saved or sent. You can play with the buttons instead.',
+        'If you allow it, the forehead game reads how your phone is tilted during a round so you can tip it for Correct or Pass. The readings are used at that moment and never saved or sent. You can play with the buttons instead.',
       ],
       [
         'When you share a result',
-        'The result goes only to the app or person you choose. It can include the winner’s name. A Daily Word result is only text. A copy of the picture may stay in the app’s temporary files on your device.',
+        'The result goes only to the app or person you choose. It can include the winner’s name. A copy of the picture may stay in the app’s temporary files on your device.',
       ],
     ],
     remove: 'Delete the app and its saved data goes with it.',
     help: [
-      ['There’s no sound', 'Sound starts off. Turn it on in Settings, then check your volume and silent mode. Hot Potato has its own switch, Beeps and buzzer, on its start page.'],
+      ['There’s no sound', 'Sound starts off. Turn it on in Settings, then check your volume and silent mode. The pass-the-phone game has its own switch, Beeps and buzzer, on its start page.'],
       [
         'Tilting doesn’t work',
-        'Check that Tilt to answer is on when you open Forehead Guess, and allow motion if your phone asks. Hold the phone sideways at your forehead with the screen facing your friends, tip it toward the floor for Correct and toward the ceiling to Pass, then come back upright. You can always tap Correct and Pass instead.',
+        'Check that Tilt to answer is on when you open the forehead game, and allow motion if your phone asks. Hold the phone sideways at your forehead with the screen facing your friends, tip it toward the floor for Correct and toward the ceiling to Pass, then come back upright. You can always tap Correct and Pass instead.',
       ],
-      ['I left in the middle of a game', 'Open the app again. An unfinished trivia game waits for you on Home. Party game rounds end when you leave them.'],
+      ['I left in the middle of a game', 'Open the app again. Trivia and the question board pick up where you left off. Party game rounds end when you leave them.'],
       [
         'It says my game isn’t being saved',
         'Your device is out of space or is blocking storage. Free up some space and reopen the game. You can keep playing, but that game may be lost when you close the app.',
